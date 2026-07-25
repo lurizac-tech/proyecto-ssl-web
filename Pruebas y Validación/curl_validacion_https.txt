@@ -1,0 +1,168 @@
+﻿* Host localhost:7189 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+System.Management.Automation.RemoteException
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying [::1]:7189...
+* schannel: disabled automatic use of client certificate
+* ALPN: curl offers http/1.1
+* ALPN: server accepted http/1.1
+* Connected to localhost (::1) port 7189
+* using HTTP/1.x
+> GET / HTTP/1.1
+System.Management.Automation.RemoteException
+> Host: localhost:7189
+System.Management.Automation.RemoteException
+> User-Agent: curl/8.13.0
+System.Management.Automation.RemoteException
+> Accept: */*
+System.Management.Automation.RemoteException
+> 
+System.Management.Automation.RemoteException
+* Request completely sent off
+< HTTP/1.1 200 OK
+System.Management.Automation.RemoteException
+< Content-Type: text/html; charset=utf-8
+System.Management.Automation.RemoteException
+< Date: Fri, 24 Jul 2026 02:06:29 GMT
+System.Management.Automation.RemoteException
+< Server: Kestrel
+System.Management.Automation.RemoteException
+< Cache-Control: no-cache, no-store
+System.Management.Automation.RemoteException
+< Pragma: no-cache
+System.Management.Automation.RemoteException
+< Set-Cookie: .AspNetCore.Antiforgery.ZHayRsdWRzY=CfDJ8Oj3AIYu50lEsIuZ414swTawyw9MXwUxO_bAn5RUPOm-_e9Qnsv7TnBpt5qdjJ3Nj198OtgCd8ZQw2969MB95iEswKueK7-5Q2AMn2_7zN5AqhW1-vJyvcJ_Od5EKt5h2-QV3nWFnLXS3ZvRcT3znNo; path=/; samesite=strict; httponly
+System.Management.Automation.RemoteException
+< Transfer-Encoding: chunked
+System.Management.Automation.RemoteException
+< X-Frame-Options: SAMEORIGIN
+System.Management.Automation.RemoteException
+< 
+System.Management.Automation.RemoteException
+{ [3633 bytes data]
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inicio de sesi&#xF3;n - CipherGate</title>
+    <script type="importmap">{
+  "imports": {
+    "./js/site.js": "./js/site.xtxxf3hu2r.js",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.js": "./lib/bootstrap/dist/js/bootstrap.bundle.6cfz1n2cew.js",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.min.js": "./lib/bootstrap/dist/js/bootstrap.bundle.min.493y06b0oq.js",
+    "./lib/bootstrap/dist/js/bootstrap.esm.min.js": "./lib/bootstrap/dist/js/bootstrap.esm.min.jj8uyg4cgr.js",
+    "./lib/bootstrap/dist/js/bootstrap.esm.js": "./lib/bootstrap/dist/js/bootstrap.esm.vr1egmr9el.js",
+    "./lib/bootstrap/dist/js/bootstrap.min.js": "./lib/bootstrap/dist/js/bootstrap.min.63fj8s7r0e.js",
+    "./lib/bootstrap/dist/js/bootstrap.js": "./lib/bootstrap/dist/js/bootstrap.notf2xhcfb.js",
+    "./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js": "./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.47otxtyo56.js",
+    "./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js": "./lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.4v8eqarkd7.js",
+    "./lib/jquery-validation/dist/additional-methods.js": "./lib/jquery-validation/dist/additional-methods.83jwlth58m.js",
+    "./lib/jquery-validation/dist/additional-methods.min.js": "./lib/jquery-validation/dist/additional-methods.min.mrlpezrjn3.js",
+    "./lib/jquery-validation/dist/jquery.validate.js": "./lib/jquery-validation/dist/jquery.validate.lzl9nlhx6b.js",
+    "./lib/jquery-validation/dist/jquery.validate.min.js": "./lib/jquery-validation/dist/jquery.validate.min.ag7o75518u.js",
+    "./lib/jquery/dist/jquery.js": "./lib/jquery/dist/jquery.0i3buxo5is.js",
+    "./lib/jquery/dist/jquery.min.js": "./lib/jquery/dist/jquery.min.o1o13a6vjx.js",
+    "./lib/jquery/dist/jquery.slim.js": "./lib/jquery/dist/jquery.slim.2z0ns9nrw6.js",
+    "./lib/jquery/dist/jquery.slim.min.js": "./lib/jquery/dist/jquery.slim.min.muycvpuwrr.js"
+  }
+}</script>
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.46ein0sx1k.css" />
+    <link rel="stylesheet" href="/css/site.l2p7v7uhrj.css" />
+    <link rel="stylesheet" href="/Proyecto_SSL_Web.styles.css" />
+</head>
+<body>
+    <header b-f87qil3cdf>
+        <nav b-f87qil3cdf class="navbar navbar-expand-sm navbar-toggleable-sm site-nav">
+            <div b-f87qil3cdf class="container">
+                <a class="navbar-brand brand-lockup" href="/">
+                    <span b-f87qil3cdf class="brand-mark" aria-hidden="true">C</span>
+                    <span b-f87qil3cdf>CipherGate</span>
+                </a>
+                <button b-f87qil3cdf class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span b-f87qil3cdf class="navbar-toggler-icon"></span>
+                </button>
+                <div b-f87qil3cdf class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul b-f87qil3cdf class="navbar-nav flex-grow-1">
+                        <li b-f87qil3cdf class="nav-item">
+                            <a class="nav-link" href="/">Acceso</a>
+                        </li>
+                        <li b-f87qil3cdf class="nav-item">
+                            <a class="nav-link" href="/Privacy">Privacidad</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div b-f87qil3cdf class="container">
+        <main b-f87qil3cdf role="main" class="pb-3">
+            
+<main class="login-stage">
+    <div class="login-grid">
+        <section class="welcome-panel">
+            <div class="eyebrow"><span class="status-dot"></span> Entorno local protegido</div>
+            <h1>Tu acceso,<br /><em>bajo control.</em></h1>
+            <p class="welcome-copy">CipherGate es el punto de entrada para probar una autenticaci├│n segura sobre un canal HTTPS.</p>
+            <div class="signal-list" aria-label="Estado de seguridad">
+                <div class="signal-item">
+                    <span class="signal-number">01</span>
+                    <span><strong>Canal cifrado</strong><small>TLS activo en localhost</small></span>
+                </div>
+                <div class="signal-item">
+System.Management.Automation.RemoteException
+                    <span class="signal-number">02</span>
+                    <span><strong>Sesi├│n preparada</strong><small>Formulario protegido contra falsificaciones</small></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="login-panel" aria-labelledby="login-title">
+            <div class="panel-kicker">Acceso de usuario <span>01 / 01</span></div>
+            <h2 id="login-title">Iniciar sesi├│n</h2>
+            <p class="panel-intro">Introduce tus credenciales para continuar.</p>
+
+
+            <form method="post">
+                <div class="field-group">
+                    <label class="form-label" for="Usuario">Usuario</label>
+                    <input class="form-control" autocomplete="username" placeholder="ej. analista.ssl" type="text" data-val="true" data-val-required="El usuario es obligatorio." id="Usuario" name="Usuario" value="" />
+                    <span class="text-danger field-validation-valid" data-valmsg-for="Usuario" data-valmsg-replace="true"></span>
+                </div>
+
+                <div class="field-group">
+                    <label class="form-label" for="Clave">Contrase&#xF1;a</label>
+                    <input class="form-control" type="password" autocomplete="current-password" placeholder="Escribe tu contrase├▒a" data-val="true" data-val-required="La contrase&#xF1;a es obligatoria." id="Clave" name="Clave" />
+                    <span class="text-danger field-validation-valid" data-valmsg-for="Clave" data-valmsg-replace="true"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary login-button">Ingresar <span aria-hidden="true">&#8594;</span></button>
+            <input name="__RequestVerificationToken" type="hidden" value="CfDJ8Oj3AIYu50lEsIuZ414swTYTNoAl7eTx0nONpR8eSz2jtUOchkWPpdztXxk4IQrkMgh9xhHmS-sD71s7R4_tmtXZXLwV8_ct3SKs9oXtq_iX9VMB7MDVbb13ASDdpycjWYM9-UDUjyj776AHQjjb7q8" /></form>
+
+            <div class="secure-note"><span aria-hidden="true">&#9670;</span> La conexi├│n se establece mediante HTTPS</div>
+        </section>
+    </div>
+</div>
+
+        </main>
+    </div>
+
+    <footer b-f87qil3cdf class="border-top footer text-muted">
+        <div b-f87qil3cdf class="container">
+            <span b-f87qil3cdf>CipherGate / Canal local protegido</span>
+            <a href="/Privacy">Privacidad</a>
+        </div>
+    </footer>
+
+    <script src="/lib/jquery/dist/jquery.min.o1o13a6vjx.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.493y06b0oq.js"></script>
+    <script src="/js/site.xtxxf3hu2r.js"></script>
+
+    
+</body>
+</html>
+100  7267    0  7267    0     0   514k      0 --:--:-- --:--:-- --:--:--  545k
+* Connection #0 to host localhost left intact

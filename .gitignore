@@ -1,0 +1,5 @@
+bin/
+obj/
+certs/*.crt
+certs/*.key
+certs/*.pfx

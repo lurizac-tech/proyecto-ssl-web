@@ -1,0 +1,21 @@
+CAPTURA DE CONSOLA - GENERACION DEL CERTIFICADO
+Fecha: 2026-07-21
+Proyecto: Proyecto SSL Web
+
+PS> $env:Path = "C:\Program Files\OpenSSL-Win64\bin;$env:Path"
+PS> openssl version
+OpenSSL 4.0.1 9 Jun 2026 (Library: OpenSSL 4.0.1 9 Jun 2026)
+
+PS> cd "C:\Users\lab1especializado\Downloads\proyecto SSL\Proyecto SSL Web"
+PS> .\scripts\generate-dev-certificate.ps1
+-----
+Certificado creado en C:\Users\lab1especializado\Downloads\proyecto SSL\Proyecto SSL Web\certs\localhost.pfx
+Contraseña del certificado: ssl-local-dev
+
+Archivos resultantes:
+- certs\localhost.crt
+- certs\localhost.pfx
+- Documentacion_Generada\cert.pem
+- Documentacion_Generada\key.pem
+
+La clave temporal localhost.key se elimina al terminar el script. La clave key.pem de esta carpeta existe solo por requisitos de documentacion de la practica y debe tratarse como secreto.

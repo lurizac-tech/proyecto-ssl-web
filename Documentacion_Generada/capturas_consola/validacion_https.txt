@@ -1,0 +1,30 @@
+CAPTURA DE CONSOLA - VALIDACION HTTPS
+Fecha: 2026-07-21
+
+PS> dotnet build
+Restauracion completada
+Proyecto SSL Web net10.0 realizado correctamente
+Compilacion realizado correctamente
+
+PS> dotnet run --launch-profile https
+Now listening on: https://localhost:7189
+Now listening on: http://localhost:5251
+Application started.
+
+PS> curl.exe -k -v --max-time 15 https://localhost:7189/
+* Connected to localhost (::1) port 7189
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: localhost:7189
+< HTTP/1.1 200 OK
+< Server: Kestrel
+
+PS> curl.exe -I --max-time 15 https://localhost:7189/
+HTTP/1.1 200 OK
+Server: Kestrel
+
+PS> certutil.exe -user -addstore -f Root ".\certs\localhost.crt"
+El certificado "localhost" se ha agregado al almacen.
+CertUtil: -addstore comando completado correctamente.
+
+Resultado: la pagina de inicio de sesion responde mediante HTTPS y el certificado local esta instalado para el usuario actual.

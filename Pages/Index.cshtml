@@ -1,0 +1,56 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Inicio de sesión";
+}
+
+<main class="login-stage">
+    <div class="login-grid">
+        <section class="welcome-panel">
+            <div class="eyebrow"><span class="status-dot"></span> Entorno local protegido</div>
+            <h1>Tu acceso,<br /><em>bajo control.</em></h1>
+            <p class="welcome-copy">CipherGate es el punto de entrada para probar una autenticación segura sobre un canal HTTPS.</p>
+            <div class="signal-list" aria-label="Estado de seguridad">
+                <div class="signal-item">
+                    <span class="signal-number">01</span>
+                    <span><strong>Canal cifrado</strong><small>TLS activo en localhost</small></span>
+                </div>
+                <div class="signal-item">
+                    <span class="signal-number">02</span>
+                    <span><strong>Sesión preparada</strong><small>Formulario protegido contra falsificaciones</small></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="login-panel" aria-labelledby="login-title">
+            <div class="panel-kicker">Acceso de usuario <span>01 / 01</span></div>
+            <h2 id="login-title">Iniciar sesión</h2>
+            <p class="panel-intro">Introduce tus credenciales para continuar.</p>
+
+            @if (!string.IsNullOrEmpty(Model.Mensaje))
+            {
+                <div class="alert alert-success" role="alert">
+                    @Model.Mensaje
+                </div>
+            }
+
+            <form method="post">
+                <div class="field-group">
+                    <label asp-for="Usuario" class="form-label"></label>
+                    <input asp-for="Usuario" class="form-control" autocomplete="username" placeholder="ej. analista.ssl" />
+                    <span asp-validation-for="Usuario" class="text-danger"></span>
+                </div>
+
+                <div class="field-group">
+                    <label asp-for="Clave" class="form-label"></label>
+                    <input asp-for="Clave" class="form-control" type="password" autocomplete="current-password" placeholder="Escribe tu contraseña" />
+                    <span asp-validation-for="Clave" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary login-button">Ingresar <span aria-hidden="true">&#8594;</span></button>
+            </form>
+
+            <div class="secure-note"><span aria-hidden="true">&#9670;</span> La conexión se establece mediante HTTPS</div>
+        </section>
+    </div>
+</div>
